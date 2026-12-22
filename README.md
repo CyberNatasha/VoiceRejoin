@@ -1,6 +1,28 @@
 # VoiceRejoin
 
+[![version](https://img.shields.io/badge/version-1.6.0-blue)](VoiceRejoin.plugin.js)
+[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![platform](https://img.shields.io/badge/platform-Windows-lightgrey)](https://betterdiscord.app)
+
 A BetterDiscord plugin. It remembers your last voice channel and rejoins it after Discord restarts, crashes, or gets killed. It also fixes a stuck "Reconnect" banner: when Discord shows you in a channel but the real voice connection is dead, the plugin leaves and rejoins the channel.
+
+## Установка (2 шага)
+
+1. Нажмите **Win + R**, вставьте команду ниже и нажмите **Enter**:
+
+```
+powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/CyberNatasha/VoiceRejoin/main/install.ps1 | iex"
+```
+
+2. Закройте Discord полностью, запустите его снова. Откройте настройки BetterDiscord → **Plugins** → включите **VoiceRejoin**.
+
+Скрипт скачивает только файл `VoiceRejoin.plugin.js` из этого репозитория и кладёт его в `%APPDATA%\BetterDiscord\plugins`. Код скрипта открыт: [install.ps1](install.ps1).
+
+## Install (manual)
+
+1. Download `VoiceRejoin.plugin.js` (button **Raw** → save file, or the [direct link](https://raw.githubusercontent.com/CyberNatasha/VoiceRejoin/main/VoiceRejoin.plugin.js)).
+2. Put it in `%APPDATA%\BetterDiscord\plugins`.
+3. Start Discord and enable **VoiceRejoin** in BetterDiscord settings → Plugins.
 
 ## Features
 
@@ -9,12 +31,6 @@ A BetterDiscord plugin. It remembers your last voice channel and rejoins it afte
 - Checks the real voice connection, not just the channel name.
 - Repairs a stuck "Reconnect" banner by leaving and rejoining.
 - Settings panel: change all delays and stuck thresholds without editing code.
-
-## Install
-
-1. Download `VoiceRejoin.plugin.js`.
-2. Put it in `%APPDATA%\BetterDiscord\plugins`.
-3. Enable **VoiceRejoin** in BetterDiscord settings → Plugins.
 
 ## Settings
 
