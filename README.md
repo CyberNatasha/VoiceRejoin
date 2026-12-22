@@ -20,8 +20,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubus
 
 ## Install (manual)
 
-1. Download `VoiceRejoin.plugin.js` (button **Raw** → save file, or the [direct link](https://raw.githubusercontent.com/CyberNatasha/VoiceRejoin/main/VoiceRejoin.plugin.js)).
-2. Put it in `%APPDATA%\BetterDiscord\plugins`.
+1. Download `VoiceRejoin.plugin.js` (button **Raw** → save file, or the [direct link](https://raw.githubusercontent.com/CyberNatasha/VoiceRejoin/main/VoiceRejoin.plugin.js)), or download the [zip archive](../../releases/latest).
+2. Put `VoiceRejoin.plugin.js` in `%APPDATA%\BetterDiscord\plugins`.
 3. Start Discord and enable **VoiceRejoin** in BetterDiscord settings → Plugins.
 
 ## Features
